@@ -1,0 +1,260 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1780111643544,
+  "projectRoot": "E:\\code_customer\\CustomersBedWars",
+  "techStack": {
+    "languages": [
+      {
+        "name": "Kotlin",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "build.gradle.kts"
+        ]
+      }
+    ],
+    "frameworks": [],
+    "packageManager": "gradle",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "src"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "build": {
+      "path": "build",
+      "purpose": "Build output",
+      "fileCount": 0,
+      "lastAccessed": 1780111643529,
+      "keyFiles": []
+    },
+    "gradle": {
+      "path": "gradle",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1780111643529,
+      "keyFiles": []
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 0,
+      "lastAccessed": 1780111643529,
+      "keyFiles": []
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\command\\WorldSubCommand.java",
+      "accessCount": 57,
+      "lastAccessed": 1780121799135,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\worldmanager\\WorldManagerCore.java",
+      "accessCount": 55,
+      "lastAccessed": 1780122610803,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\CustomersBedWars.java",
+      "accessCount": 31,
+      "lastAccessed": 1780125816664,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\command\\BedWarsCommand.java",
+      "accessCount": 31,
+      "lastAccessed": 1780127280005,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\game\\map\\MapBindingMenu.java",
+      "accessCount": 24,
+      "lastAccessed": 1780130191042,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\game\\room\\GameRoom.java",
+      "accessCount": 22,
+      "lastAccessed": 1780123842021,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\worldmanager\\WorldData.java",
+      "accessCount": 10,
+      "lastAccessed": 1780119662676,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\game\\GameManager.java",
+      "accessCount": 10,
+      "lastAccessed": 1780123545361,
+      "type": "file"
+    },
+    {
+      "path": "",
+      "accessCount": 9,
+      "lastAccessed": 1780117809547,
+      "type": "directory"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\listener\\MapBindingListener.java",
+      "accessCount": 9,
+      "lastAccessed": 1780130178398,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\listener\\WorldListener.java",
+      "accessCount": 8,
+      "lastAccessed": 1780123808846,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\game\\map\\IslandData.java",
+      "accessCount": 7,
+      "lastAccessed": 1780124428104,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\listener\\PlayerConnectionListener.java",
+      "accessCount": 5,
+      "lastAccessed": 1780121348870,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\resources\\plugin.yml",
+      "accessCount": 5,
+      "lastAccessed": 1780122498432,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\resources\\config.yml",
+      "accessCount": 5,
+      "lastAccessed": 1780124237127,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\game\\map\\MapBinding.java",
+      "accessCount": 5,
+      "lastAccessed": 1780124452331,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\game\\map\\ResourceNode.java",
+      "accessCount": 5,
+      "lastAccessed": 1780124475984,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer",
+      "accessCount": 4,
+      "lastAccessed": 1780122890306,
+      "type": "directory"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\listener\\GamePlayListener.java",
+      "accessCount": 3,
+      "lastAccessed": 1780121192269,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\game\\team\\GameTeam.java",
+      "accessCount": 3,
+      "lastAccessed": 1780123453840,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\scoreboard\\ScoreboardManager.java",
+      "accessCount": 3,
+      "lastAccessed": 1780123604849,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\scoreboard\\BossbarManager.java",
+      "accessCount": 3,
+      "lastAccessed": 1780123617311,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\game\\team\\TeamColor.java",
+      "accessCount": 2,
+      "lastAccessed": 1780123270547,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\game\\room\\RoomStatus.java",
+      "accessCount": 2,
+      "lastAccessed": 1780123270650,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\game\\player\\GamePlayer.java",
+      "accessCount": 2,
+      "lastAccessed": 1780123275486,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\utils\\MessageUtil.java",
+      "accessCount": 1,
+      "lastAccessed": 1780112249386,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\config\\GameConfig.java",
+      "accessCount": 1,
+      "lastAccessed": 1780112250625,
+      "type": "file"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\game",
+      "accessCount": 1,
+      "lastAccessed": 1780115604753,
+      "type": "directory"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\listener",
+      "accessCount": 1,
+      "lastAccessed": 1780121161843,
+      "type": "directory"
+    },
+    {
+      "path": "src",
+      "accessCount": 1,
+      "lastAccessed": 1780122505797,
+      "type": "directory"
+    },
+    {
+      "path": "src\\main\\java\\cn\\cyanbukkit\\customer\\game\\map\\MapManager.java",
+      "accessCount": 1,
+      "lastAccessed": 1780124738657,
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "accessCount": 1,
+      "lastAccessed": 1780130941432,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

@@ -1,0 +1,45 @@
+name: CustomersBedWars
+description: $description
+prefix: WaiGame
+version: '${version}'
+
+main: cn.cyanbukkit.customer.CustomersBedWars
+api-version: '1.21'
+load: STARTUP
+softdepend:
+  - Multiverse-Core
+
+authors: [ CyanBukkit, Claude ]
+website: www.cyanbukkit.net
+
+# 指令定义
+commands:
+  bedwars:
+    description: 起床战争主指令
+    usage: /bedwars <join|leave|world|reload|help>
+    aliases: [ bw ]
+    permission: bedwars.user
+    permission-message: '§c你没有权限使用此指令！'
+
+# 权限节点
+permissions:
+  bedwars.user:
+    description: 起床战争普通玩家权限
+    default: true
+    children:
+      bedwars.command.join: true
+      bedwars.command.leave: true
+
+  bedwars.admin:
+    description: 起床战争管理员权限（世界管理、配置重载）
+    default: op
+    children:
+      bedwars.user: true
+      bedwars.command.world: true
+      bedwars.command.reload: true
+
+  bedwars.*:
+    description: 起床战争所有权限
+    default: op
+    children:
+      bedwars.admin: true

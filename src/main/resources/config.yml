@@ -1,0 +1,61 @@
+# CustomersBedWars - 起床战争配置文件
+# 服务器版本: 1.21.1
+
+# ==================== 全局大厅设置 ====================
+lobby:
+  world: "world"
+  # 大厅出生点坐标（如设置，玩家未匹配到房间时传送到此处）
+  # spawn:
+  #   x: 0.0
+  #   y: 64.0
+  #   z: 0.0
+  #   yaw: 0.0
+  #   pitch: 0.0
+
+# ==================== 世界管理配置 ====================
+# 注册的世界列表，控制自动加载、备份、游戏地图属性
+# 每个世界可通过指令 /bw world autoload <世界名> true 设置自动加载
+# 游戏地图（isGameMap=true）会在游戏结束后自动 RestoreMAP 恢复
+worlds: []
+# worlds:
+#   - worldName: "bw_classic"
+#     displayName: "经典起床战争"
+#     autoLoad: true
+#     isGameMap: true
+#     sourcePath: "world_templates/bw_classic"
+#     backupEnabled: true
+#     description: "经典4队起床战争地图"
+#   - worldName: "bw_duo"
+#     displayName: "双人起床战争"
+#     autoLoad: true
+#     isGameMap: true
+#     sourcePath: ""
+#     backupEnabled: true
+#     description: "双人模式地图"
+
+# ==================== 游戏房间配置 ====================
+# 每个房间对应一个已加载的游戏世界
+rooms:
+  # 房间1：经典4队
+  classic_4v4:
+    world: "bw_classic"          # 对应的游戏世界名（必须先加载该世界）
+    min-players: 2               # 最少玩家数（达到后开始倒计时）
+    max-players: 8               # 最大玩家数
+    wait-time: 30                # 倒计时等待时间（秒）
+    game-time: 1800              # 游戏最大时长（秒），默认30分钟
+    # 队伍出生点配置（可选，也可通过代码设置）
+    # teams:
+    #   red:
+    #     spawn: { x: 100, y: 64, z: 100, yaw: 90 }
+    #     bed: { x: 102, y: 64, z: 100 }
+    #   blue:
+    #     spawn: { x: -100, y: 64, z: 100, yaw: -90 }
+    #     bed: { x: -102, y: 64, z: 100 }
+
+  # 房间2：双人模式
+  duo:
+    world: "bw_duo"
+    min-players: 2
+    max-players: 4
+    wait-time: 20
+    game-time: 1200              # 20分钟
